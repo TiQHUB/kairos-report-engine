@@ -54,3 +54,8 @@ certs/
 # Ignore test files and generated PDFs
 test_*.py
 *.pdf
+
+# TLS material is generated locally (generate_cert.sh / docker-entrypoint.sh); never commit keys
+certs/
+*.pem
+*.key
